@@ -1,0 +1,6 @@
+{
+  "name": "Dattawadi Multispeciality Hospital",
+  "description": "Premium, trustworthy multispeciality healthcare in Pimpri-Chinchwad, Maharashtra. Quality healthcare with compassion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
